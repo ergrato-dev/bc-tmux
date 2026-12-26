@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Entras en un equipo de plataforma que mantiene una flota de servidores Linux. Todo el mundo trabaja por SSH dentro de tmux, pero cada persona tiene una versión distinta: unos con 3.2a, otros con 3.4, alguno con una versión compilada a mano. Los scripts del equipo fallan de forma rara en las versiones viejas y nadie sabe qué sesiones quedaron abiertas en cada máquina.

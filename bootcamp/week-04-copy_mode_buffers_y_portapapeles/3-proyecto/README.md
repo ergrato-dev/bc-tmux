@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Trabajas en tu portátil con WSL y, dos veces al día, por SSH en un servidor de staging. En local copias un comando de un log con el ratón y pegas en Slack: llega `aÃ±o` en lugar de `año`. En staging copias con `y` en copy mode y no pega nada, porque `xclip` copió en un portapapeles del servidor que nadie ve. Cada sitio necesita un camino distinto, y tu config debería elegirlo sola.

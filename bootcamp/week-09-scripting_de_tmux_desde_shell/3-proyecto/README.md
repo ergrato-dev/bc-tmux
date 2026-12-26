@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Cada mañana abres los mismos tres sitios por proyecto: el editor, una ventana para levantar el servicio y otra para los logs, todos en el directorio del repositorio. Lo haces a mano, en otro orden cada día, y cuando cierras sin querer la ventana de logs tardas un minuto en dejarla como estaba. En el equipo hay un `dev.sh` que lo intenta, pero si lo lanzas dos veces te deja seis ventanas, con el repositorio `api` abierto se mete en la sesión `api-2` de tu compañero y un día ejecutó el nombre de una carpeta descargada.

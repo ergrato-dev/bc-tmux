@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 `bin/dev-up` ya te deja cada proyecto en su sesión, pero para usarlo sales de tmux o abres una ventana, escribes la ruta entera y vuelves. Con doce repositorios en `~/src`, te acuerdas del nombre de tres. Y cuando un compañero te pide «pásame lo que salió en la terminal» al reproducir un fallo, ya es tarde: el scroll se perdió o el error estaba en un panel que cerraste.

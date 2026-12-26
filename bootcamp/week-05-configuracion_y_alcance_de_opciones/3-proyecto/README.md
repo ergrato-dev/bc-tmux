@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu `tmux.conf` de la semana 04 tiene veinte líneas. Dentro de tres semanas tendrá ciento cincuenta: status line, teclas de navegación, terminal. Si todo sigue en un archivo, cada cambio es buscar entre líneas que no recuerdas por qué están, y cada `prefix` `r` es rezar para no duplicar nada. Además, te has dado cuenta de que no sabes de dónde sale el valor de una opción cuando un panel se comporta distinto que los demás.

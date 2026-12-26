@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu equipo empieza a compartir el kit: tres personas lo enlazan en `~/.config/tmux` y cada una ha pegado en su `local.conf` un par de plugins copiados de un README, sin versión. Al mes, en una máquina `prefix` `C-s` guarda las sesiones y en otra no hace nada, y nadie sabe qué versión de qué tiene cada uno. Mientras tanto, la status line sigue con el `#(...)` de la rama git escrito a mano en medio de un format de 300 caracteres.

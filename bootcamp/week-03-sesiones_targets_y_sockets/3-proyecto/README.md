@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Con una sesión por proyecto, en una semana acabas con seis: `api`, `web`, `notas`, `infra`... Para saltar entre ellas abres `choose-tree`, buscas con la vista y rezas para que `tmux attach -t api` no te deje en `api-vieja`. Desde dentro de tmux, además, `attach` falla con el error de anidado y tienes que acordarte de que lo que querías era `switch-client`.

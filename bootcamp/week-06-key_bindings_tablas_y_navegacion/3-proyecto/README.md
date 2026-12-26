@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Llevas una semana con el kit modular y ya te pesan tres cosas cada día. Para agrandar un panel pulsas `prefix` `C-→` diez veces. Para ir al panel de al lado pulsas `prefix` `→`, y si dentro hay `less` o un editor, sus propias teclas de movimiento chocan con las tuyas. Y cuando un compañero te pregunta "¿qué teclas tiene tu kit?", no lo sabes sin abrir `conf.d/20-bindings.conf`.

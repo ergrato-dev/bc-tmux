@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Tu kit ya tiene modo resize, navegación con `C-h/j/k/l` y un interruptor `@kit-nav`, pero la barra de abajo sigue siendo la verde de fábrica: no te dice si pulsaste el prefix, si estás en el modo resize, si la ventana tiene un panel con zoom o si apagaste la navegación. Y cada vez que cambias de repo en un panel, haces `git branch` para saber en qué rama estás.
