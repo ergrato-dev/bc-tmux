@@ -28,8 +28,8 @@ Lee `CLAUDE.md` y luego revisa todos los archivos de `bootcamp/<semana>/`. Repor
 - [ ] `checks.json` existe, es válido; `./scripts/verificar-semana.sh NN` falla contra el starter y `ENTREGA=solucion ./scripts/verificar-semana.sh NN` pasa N/N
 - [ ] README tiene `## 🔗 Navegación` y la semana figura en `bootcamp/README.md`
 - [ ] Hay 6 labs en `2-practicas/`
-- [ ] Cada lab tiene `README.md`, `starter/` y `solucion/`
-- [ ] El proyecto tiene `README.md`, `starter/` y `solucion/`
+- [ ] Cada lab tiene `README.md` y `starter/`, sin `solucion/`
+- [ ] El proyecto tiene `README.md` y `starter/`; su solución está en `bc-instructor`, no aquí
 - [ ] `0-assets/` tiene los diagramas que pide el contenido: ninguno que sea una lista o tabla dibujada, ningún concepto de grafo/flujo/secuencia sin diagrama. Solo `.svg` (ningún `.md`), cada uno con `viewBox`, `role="img"`, `<title>`, fondo `#0d1117` y la paleta de `CLAUDE.md`, y enlazado desde `1-teoria/`
 
 **Calidad de configs y scripts**

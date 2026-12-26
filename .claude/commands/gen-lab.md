@@ -40,11 +40,7 @@ Estructura obligatoria en este orden:
 - Cada TODO dice qué comando u opción de tmux usar; si hay un `echo "sin implementar"`, el TODO dice que se borra
 - Excepción: los labs de config rota a propósito llevan `roto`/`rota`/`debug` en el nombre de la carpeta
 
-**`bootcamp/<semana>/2-practicas/lab-<NN>-<nombre>/solucion/`**
-
-- Solución completa, funcional, sin TODOs
-- Código limpio con los estándares de CLAUDE.md
-- Comentarios solo donde el WHY no es obvio
+No generes `solucion/`: el lab es guiado y sus criterios de éxito bastan.
 
 ### Criterio de calidad del lab
 

@@ -120,15 +120,15 @@ Apunta al proyecto siempre con `{proyecto}`, nunca con `3-proyecto/starter` lite
 así la misma comprobación valida la solución de referencia con
 `ENTREGA=solucion ./scripts/verificar-semana.sh NN`.
 
-Las carpetas `solucion/` no están en este repositorio: viven en el repo privado
-`ergrato-dev/bc-tmux-instructor`, con las mismas rutas relativas. Para validar
-una solución, cópialas encima de tu clon (`solucion/` está en `.gitignore`, así
-que no ensucian el árbol):
+Las soluciones no están en este repositorio. La del proyecto vive en el repo privado
+`ergrato-dev/bc-instructor`, en `bc-tmux/week-NN-slug/3-proyecto/solucion/`. Para validarla, cópiala
+temporalmente y bórrala al terminar:
 
 ```bash
-git clone git@github.com:ergrato-dev/bc-tmux-instructor.git ../bc-tmux-instructor
-cp -a ../bc-tmux-instructor/bootcamp/. bootcamp/
+week=week-03-sesiones_targets_y_sockets
+cp -a "../bc-instructor/bc-tmux/$week/3-proyecto/solucion" "bootcamp/$week/3-proyecto/"
 ENTREGA=solucion ./scripts/verificar-semana.sh 03
+rm -r "bootcamp/$week/3-proyecto/solucion"
 ```
 
 ---

@@ -62,12 +62,10 @@ week-NN-nombre_del_tema/
 │   ├── README.md              # Índice de labs con duración estimada
 │   └── lab-NN-nombre/
 │       ├── README.md          # Enunciado, instrucciones, criterios de éxito
-│       ├── starter/           # tmux.conf y/o scripts con TODOs
-│       └── solucion/          # Solución de referencia (repo privado, en .gitignore)
+│       └── starter/           # tmux.conf y/o scripts con TODOs
 ├── 3-proyecto/
 │   ├── README.md
-│   ├── starter/               # tmux-kit de la semana anterior + TODOs
-│   └── solucion/              # tmux-kit al terminar esta semana
+│   └── starter/               # tmux-kit de la semana anterior + TODOs
 ├── 4-recursos/
 │   ├── ebooks-free/README.md
 │   ├── videografia/README.md
@@ -211,7 +209,7 @@ Cada check corre contra un servidor **aislado** (`-L bc-check`) que nunca toca l
 ./scripts/verificar-enlaces.sh                     # estructura, enlaces, starters
 ./scripts/generar-navegacion.sh NN                 # tabla anterior/siguiente al pie de cada documento
 ./scripts/verificar-semana.sh NN                   # autograding de una semana
-ENTREGA=solucion ./scripts/verificar-semana.sh NN  # valida la solución de referencia
+ENTREGA=solucion ./scripts/verificar-semana.sh NN  # valida la solución, copiada temporalmente desde bc-instructor
 
 # Probar una config sin tocar tu sesión
 tmux -L prueba -f ruta/tmux.conf
@@ -264,7 +262,7 @@ Solo enlaces comprobados al escribir la semana; nada inventado.
 
 ## Notas para Claude al generar contenido
 
-- Las soluciones viven en el repo privado `ergrato-dev/bc-tmux-instructor` (misma ruta relativa). En este repo `solucion/` está en `.gitignore`: se generan aquí, se prueban con `ENTREGA=solucion` y se copian al repo privado con `(cd bootcamp && find . -type d -name solucion -prune -exec cp -a --parents {} ../../bc-tmux-instructor/bootcamp/ \;)` y se hace commit allí. Para traerlas: `cp -a ../bc-tmux-instructor/bootcamp/. bootcamp/`.
+- Las soluciones no van en este repo. Los labs son guiados y no llevan `solucion/`. La del proyecto va en el repo privado `ergrato-dev/bc-instructor`, en `bc-tmux/week-NN-slug/3-proyecto/solucion/`. Para validarla, cópiala temporalmente a `3-proyecto/solucion/`, corre `ENTREGA=solucion ./scripts/verificar-semana.sh NN` y bórrala antes del commit. El CI no la comprueba.
 - Cada semana nueva lleva `checks.json` escrito antes que el contenido y pasa `./scripts/verificar-enlaces.sh`.
 - Probar toda solución con tmux 3.4 y un servidor aislado; nunca ejecutar `kill-server` sin `-L`.
 - Al generar teoría, máximo 600 palabras. Preferir ejemplos concretos de config sobre explicaciones abstractas. Todo ejemplo de config se puede pegar y funciona en 3.4.

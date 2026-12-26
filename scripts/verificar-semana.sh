@@ -195,7 +195,7 @@ verificar_semana() {
     rojo "No existe $dir/3-proyecto/${ENTREGA:-starter}."
     # Las soluciones viven en el repo privado; sin copiarlas no hay nada que corregir.
     [[ "${ENTREGA:-starter}" == solucion ]] &&
-      gris "Las soluciones están en ergrato-dev/bc-tmux-instructor: ver docs/autograding.md"
+      gris "Las soluciones están en ergrato-dev/bc-instructor: ver docs/autograding.md"
     exit 1
   fi
 

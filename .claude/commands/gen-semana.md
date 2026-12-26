@@ -59,7 +59,7 @@ Sin cupo fijo. Recorre la teoría y dibuja un diagrama donde el texto se queda c
 
 ### 6–17. `bootcamp/<carpeta>/2-practicas/lab-0N-<nombre>/` — Los 6 labs
 
-Para **cada** lab genera 3 archivos:
+Para **cada** lab genera 2 elementos:
 
 **`README.md`** con secciones en orden:
 1. Título + duración estimada
@@ -74,10 +74,7 @@ Para **cada** lab genera 3 archivos:
 - TODOs comentados (`# TODO: ...`) donde el estudiante debe implementar
 - Carga sin errores con los TODOs sin completar (salvo labs rotos a propósito)
 
-**`solucion/`** con:
-- Solución completa y funcional, sin TODOs
-- Estándares de `CLAUDE.md` § Estándares de tmux (`-g` explícito, XDG, scripts estrictos e idempotentes)
-- Probada con tmux 3.4 en el laboratorio
+Sin carpeta `solucion/`: el lab es guiado.
 
 ### 18. `bootcamp/<carpeta>/3-proyecto/README.md`
 - Contexto de negocio/técnico concreto (no abstracto)
@@ -94,7 +91,8 @@ Para **cada** lab genera 3 archivos:
 - TODOs en cada target a implementar
 - Cada `bin/*` responde al uso incorrecto con exit 2 desde el inicio
 
-### 20. `bootcamp/<carpeta>/3-proyecto/solucion/` (tmux-kit al terminar la semana)
+### 20. Solución del proyecto (tmux-kit al terminar la semana)
+- En `../bc-instructor/bc-tmux/<carpeta>/3-proyecto/solucion/`, nunca en este repo
 - Solución completa y profesional
 
 ### 21. `bootcamp/<carpeta>/4-recursos/ebooks-free/README.md`

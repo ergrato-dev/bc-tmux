@@ -44,12 +44,12 @@ Secciones obligatorias:
 
 **`bootcamp/<semana>/3-proyecto/starter/`** (el `tmux-kit` de la semana anterior)
 
-- Copia exacta de `../week-(NN-1)-*/3-proyecto/solucion/` (ver `docs/proyecto-hilo-conductor.md`) más los TODOs de esta semana
+- Copia exacta de `../bc-instructor/bc-tmux/week-(NN-1)-*/3-proyecto/solucion/` (ver `docs/proyecto-hilo-conductor.md`) más los TODOs de esta semana
 - La config carga sin error con los TODOs sin completar; los scripts pasan `bash -n`
 - Scripts que respetan `TMUX_SOCKET` (`tmux ${TMUX_SOCKET:+-L "$TMUX_SOCKET"}`)
 - Cada TODO nombra el comando de tmux, las variables de formato o el lab de la semana donde se vio
 
-**`bootcamp/<semana>/3-proyecto/solucion/`** (el `tmux-kit` al terminar esta semana)
+**`../bc-instructor/bc-tmux/<semana>/3-proyecto/solucion/`** (el `tmux-kit` al terminar esta semana; nunca en este repo)
 
 - Solución completa al 100%
 - Código profesional, sin atajos
