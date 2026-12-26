@@ -28,12 +28,4 @@ jobs:
       - name: Construir el laboratorio
         run: docker compose build
 
-      # Cada solucion de referencia tiene que pasar el autograding de su semana.
-      # Cuando las soluciones se muden al repo del instructor, este paso va con ellas.
-      - name: Las soluciones pasan su checks.json
-        run: |
-          shopt -s nullglob
-          for f in bootcamp/week-*/checks.json; do
-            semana=$(basename "$(dirname "$f")" | cut -d- -f2)
-            ENTREGA=solucion ./scripts/verificar-semana.sh "$semana"
-          done
+      # Las soluciones viven en el repo privado del instructor: se validan allí, no en este CI.
